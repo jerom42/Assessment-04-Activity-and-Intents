@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+    <style name="WhiteRadioButton" parent="Theme.AppCompat.Light">
+        <item name="colorControlNormal">#FFFFFF</item> <!-- Unselected circle color -->
+        <item name="colorControlActivated">#FFFFFF</item> <!-- Selected circle color -->
+        <item name="android:textColor">#FFFFFF</item> <!-- Text color -->
+    </style>
+</resources>
